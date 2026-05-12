@@ -1,0 +1,44 @@
+{
+  "blogs": [
+    {
+      "title": "Vel et natus velit s",
+      "description": "Ut ipsum cillum cul123",
+      "category": "Dolor maxime et repu",
+      "author": "Voluptas id sed dolo",
+      "image": "Corporis quia dolor ",
+      "date": "1994-01-30",
+      "id": "mBHNvv6nv78"
+    }
+  ],
+  "users": [
+    {
+      "name": "David Villarreal",
+      "email": "cuzeci@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "role": "user",
+      "id": "N2Ba53M1KBc"
+    },
+    {
+      "name": "Twinkle kanjani",
+      "email": "kanjanitwinkle41@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "id": "ryU1tn7hJAo"
+    },
+    {
+      "name": "Orla Luna",
+      "email": "vumubese@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "role": "user",
+      "id": "GaTjBhLZEG0"
+    },
+    {
+      "name": "Raja Maddox",
+      "email": "unknown@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "id": "akcFgy7ki_o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
