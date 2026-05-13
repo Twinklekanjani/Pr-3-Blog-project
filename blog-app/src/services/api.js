@@ -20,3 +20,8 @@ export const registerUser = (data) =>
   API.post("/users", data);
 
 export const getUsers = () => API.get("/users");
+
+
+
+
+

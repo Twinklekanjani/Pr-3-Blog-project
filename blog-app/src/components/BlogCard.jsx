@@ -3,13 +3,12 @@ import { Link } from "react-router-dom";
 
 const BlogCard = ({ blog, onDelete }) => {
   return (
-    <div className="card">
+    <div className="row">
+      <div className="col-md-6">
+        <div className="card">
       <img
         src={blog.image}
         alt={blog.title}
-        width="100%"
-        height="200px"
-        style={{ objectFit: "cover" }}
       />
 
       <h2>{blog.title}</h2>
@@ -43,6 +42,8 @@ const BlogCard = ({ blog, onDelete }) => {
           </Link>
         </>
       )}
+    </div>
+      </div>
     </div>
   );
 };
